@@ -1,0 +1,283 @@
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    background-color:#D8C1B8;
+    color: #1E150C;
+}
+
+.navbar{
+    background-color:#F8C8DC;
+    padding: 14px 24px;
+}
+
+.navbar-brand{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#1E150C;
+    font-family:'EB Garamond', serif;
+    font-size:40px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.navbar-menu{
+    display:none;
+}
+
+.navbar-menu.is-active{
+    display:flex;
+    flex-direction:column;
+    gap:9px;
+    margin-top:16px;
+}
+
+.navbar-item{
+    display:block;
+    padding:12px;
+    background-color:#E37383;
+    color:#1E150C;
+    text-decoration:none;
+    text-align:center;
+    border-radius:9px;
+    transition:background-color 0.4s ease;
+}
+
+.navbar-item:hover,.navbar-item:focus-visible{
+    background-color:#E0BFB8;
+}
+.navbar-burger:focus-visible,.logo:focus-visible{
+    outline:2px solid #1E150C;
+    outline-offset:4px;
+}
+
+.welcome-section{
+    text-align:center;
+    padding:36px 23px 23px;
+}
+
+.welcome-section h1 {
+    margin-bottom:14px;
+    font-family:'EB Garamond', serif;
+    font-size:50px;
+}
+
+.welcome-section p {
+    font-family:'Poppins', sans-serif;
+    font-size:16px;
+    margin-top:0;
+}
+
+.mainphoto{
+    text-align:center;
+    padding:25px;
+}
+.mainphoto img{
+    width:100%;
+    max-width:900px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    border-radius:8px;
+}
+.aboutme-image{
+    text-align:center;
+}
+.aboutme-image img{
+    width:100%;
+    max-width:400px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    border-radius:10px;
+}
+
+.aboutme-section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+    padding: 35px 20px;
+}
+
+.aboutme-content{
+    text-align:center;
+}
+.aboutme-content h2{
+    font-family:'EB Garamond', serif;
+    font-size:36px;
+    margin-bottom:15px;
+}
+.aboutme-content p{
+    font-family:'Poppins', san-serif;
+    font-size:16px;
+    line-height:1.6;
+}
+
+.primary-button{
+    display:inline-block;
+    background-color:#E37383;
+    color:#1E150C;
+    padding:12px 25px;
+    text-decoration:none;
+    font-family:'Poppins', sans-serif;
+    font-size:14px;
+    font-weight:500;
+    border-radius:9px;
+    transition:background-color 0.4s ease, transform 0.3s ease;
+}
+.primary-button:hover,.primary-button:focus-visible{
+    background-color:#E0BFB8;
+    transform:scale(1.06);
+}
+
+.lashstyles{
+    text-align:center;
+    padding:40px 20px;
+}
+.lashstyles h2{
+    font-family:'EB Garamond', serif;
+    font-size:36px;
+    margin-bottom:25px;
+}
+.lashstyles-services{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:23px;
+    margin-bottom:30px;
+}
+.service-card img{
+    width:100%;
+    height:290px;
+    object-fit:cover;
+    display:block;
+    margin:0 auto;
+    border-radius:8px;
+}
+.service-card h3{
+    font-family:'EB Garamond', serif;
+    font-size:28px;
+    margin-top:18px;
+    margin-bottom:10px;
+    color:#1E150C;
+}
+.lashstyles>.primary-button{
+    margin-top:10px;
+}
+
+.footer{
+    background-color:#F8C8DC;
+    color:#1E150C;
+    text-align:center;
+    padding:20px;
+    margin-top:35px;
+    font-family:'Poppins',sans-serif;
+    font-size:15px;
+}
+
+.services-section{
+    text-align:center;
+    padding:40px 20px;
+}
+.services-section h1{
+    font-family:'EB Garamond',serif;
+    font-size:50px;
+    margin-bottom:30px;
+}
+.services-container{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:25px;
+    margin-bottom:30px;
+}
+.services-container .service-card{
+    padding:16px;
+    background-color:#F8C8DC;
+    border-radius:10px;
+}
+.services-container .service-card img{
+    width:100%;
+    height:290px;
+    object-fit:cover;
+}
+
+.contact-section{
+    text-align:center;
+    padding:40px 20px;
+}
+.contact-section h1{
+    font-family:'EB Garamond', serif;
+    font-size:50px;
+    margin-bottom:15px;
+}
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin:30px auto;
+    text-align:left;
+}
+.contact-form input{
+    padding:10px;
+    border:1px solid #E0BFB8;
+    border-radius:7px;
+    font-family:'Poppins',sans-serif;
+    font-size:15px;
+}
+.contact-form #message{
+    height:100px;
+}
+.contact-form button{
+    align-self:center;
+    border:none;
+    cursor:pointer;
+}
+.contact-info{
+    text-align:center;
+    margin:30px auto;
+}
+.contact-info h2{
+    font-family:'EB Garamond',serif;
+    font-size:36px;
+    margin-bottom:12px;
+}
+.contact-info p{
+    font-family:'Poppins', sans-serif;
+    font-size:16px;
+}
+
+@media screen and (min-width:768px){
+    .navbar{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+    .navbar-menu,.navbar-menu.is-active{
+        display:flex;
+        flex-direction:row;
+        gap:10px;
+        margin-top:0;
+    }
+    .navbar-burger{
+        display:none;
+    }
+    .lashstyles-services{
+        grid-template-columns:repeat(3,1fr);
+    }
+    .aboutme-section{
+        flex-direction:row;
+        justify-content:center;
+        text-align:left;
+        gap:40px;
+    }
+    .aboutme-image,.aboutme-content{
+        flex:1,
+    }
+    .services-container{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
